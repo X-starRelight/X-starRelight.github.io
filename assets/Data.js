@@ -172,4 +172,19 @@ const partnersData = [
             },
         ],
     },
+    {
+        id: 5,
+        name: "Samsara小残",
+        role: "合作者",
+        sign: undefined,
+        slogan: undefined,
+        skills: [],
+        avatar: "https://i1.hdslb.com/bfs/face/947f7871917cefebd0b0381de6c82884c1001cce.jpg@128w_128h_1c_1s.webp",
+        link: [
+            {
+                name: "BiliBili",
+                link: "https://space.bilibili.com/3706996345800923",
+            },
+        ],
+    },
 ];
